@@ -1,0 +1,32 @@
+@media print {
+
+    /* Nascondi navigazione e footer per stampa pulita */
+    nav,
+    footer,
+    .md-header,
+    .md-footer {
+        display: none !important;
+    }
+
+    /* Migliora il contrasto e i margini */
+    body {
+        color: #000;
+        background: #fff !important;
+        margin: 20px;
+        font-size: 12pt;
+    }
+
+    /* Titoli più grandi */
+    h1,
+    h2,
+    h3 {
+        page-break-after: avoid;
+        color: #111;
+    }
+
+    /* Link senza colore evidenziato */
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+}

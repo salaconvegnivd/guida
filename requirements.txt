@@ -1,0 +1,5 @@
+mkdocs-material
+mkdocs-glightbox
+mkdocs-table-reader-plugin
+mkdocs-macros-plugin
+mkdocs-print-site-plugin

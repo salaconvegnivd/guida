@@ -1,0 +1,68 @@
+site_name: Guida Sala Convegni - Villa Doria d'Angri
+repo_url: https://github.com/salaconvegnivd/guida.git
+theme:
+  name: material
+  language: it
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.tabs.sticky
+    - navigation.instant
+    - navigation.instant.prefetch
+    - navigation.instant.progress
+    - navigation.sections
+    - navigation.path
+    - search.suggest
+    - search.highlight
+  palette: 
+    # Palette toggle for light mode
+    - scheme: default
+      toggle:
+        icon: material/brightness-7 
+
+
+        name: Switch to dark mode
+
+    # Palette toggle for dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  - print-site:
+      add_to_navigation: true
+      print_page_title: "🖨️"
+      print_site_title: "Guida Sala Convegni - PDF"
+extra_css:
+  - css/print.css
+extra:
+  generator: false
+
+markdown_extensions:
+  - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+nav:
+  - Home: index.md
+  - Specifiche Tecniche:
+      - Panoramica Sala: specifiche.md
+      - Composizione Armadio Regia: armadio-regia.md
+  - Dispositivi e Controlli:
+      - Dispositivi in sala: dispositivi.md
+      - Controllo da Tablet: tablet.md
+  - Accensione/Spegnimento:
+      - Come accendere: accensione.md
+      - Come spegnere: spegnimento.md
+  - Scenari d'Uso:
+      - Proiezione da Regia: scenari/regia.md
+      - Proiezione dal Tavolo: scenari/tavolo.md
+      - Intervento Remoto (Teams): scenari/remoto.md
+      - Registrazione con Arec: scenari/arec.md
+  - Problemi & Soluzioni:
+      - Problemi Noti: problemi-noti.md
+      - Risoluzione Problemi: troubleshooting.md
+
+copyright: Creato da Marco Marotta
